@@ -21,7 +21,8 @@ const Footer: React.FC = () => {
             </a>
 
             <a
-              href="#"
+              href="https://i-one-app-bucket.s3.eu-west-2.amazonaws.com/application-e2b693a2-c6d5-4356-9c19-0032ccff7d8c.apk"
+              target="_blank"
               className="rounded-lg hover:scale-105 hover:transition-all ease-in-out"
             >
               <PlayStoreSvg />
